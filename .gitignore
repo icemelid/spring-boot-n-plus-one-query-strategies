@@ -1,10 +1,14 @@
+
 HELP.md
+
+### Maven ###
 target/
 .mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
 !**/src/main/**/target/
 !**/src/test/**/target/
 
-### STS ###
+### Spring Tool Suite ###
 .apt_generated
 .classpath
 .factorypath
@@ -14,7 +18,7 @@ target/
 .sts4-cache
 
 ### IntelliJ IDEA ###
-.idea
+.idea/
 *.iws
 *.iml
 *.ipr
@@ -32,19 +36,32 @@ build/
 ### VS Code ###
 .vscode/
 
-### Maven ###
-target/
-.mvn/timing.properties
-
 ### Java ###
 *.class
 *.log
+*.ctxt
+
+### Java archives ###
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
 
 ### Environment / Secrets ###
 .env
 .env.*
 !.env.example
 
+### JVM crash logs ###
+hs_err_pid*
+replay_pid*
+
 ### OS ###
 .DS_Store
 Thumbs.db
+
+### J2ME ###
+.mtj.tmp/
