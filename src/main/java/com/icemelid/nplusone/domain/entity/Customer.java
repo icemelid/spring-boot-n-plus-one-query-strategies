@@ -5,6 +5,8 @@ import jakarta.persistence.*;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.hibernate.annotations.BatchSize;
+
 @Entity
 @Table(name = "customers")
 public class Customer {
@@ -23,6 +25,7 @@ public class Customer {
         mappedBy = "customer",
         fetch = FetchType.LAZY
     )
+    @BatchSize(size = 10)
     private List<Order> orders = new ArrayList<>();
 
     protected Customer() {
